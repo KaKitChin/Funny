@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>星际闪避：好玩的小游戏</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <div>
+          <p class="tag">Fun Arcade</p>
+          <h1>星际闪避</h1>
+          <p class="subtitle">左右移动你的飞船，躲开陨石，冲刺更高分！</p>
+        </div>
+        <div class="stats">
+          <div class="stat">
+            <span class="label">最高分</span>
+            <span id="bestScore" class="value">0</span>
+          </div>
+          <div class="stat">
+            <span class="label">当前分</span>
+            <span id="currentScore" class="value">0</span>
+          </div>
+          <div class="stat">
+            <span class="label">速度</span>
+            <span id="speed" class="value">1.0x</span>
+          </div>
+        </div>
+      </header>
+
+      <main class="game-shell">
+        <div class="panel">
+          <canvas id="game" width="640" height="420" aria-label="星际闪避游戏" role="img"></canvas>
+          <div id="overlay" class="overlay">
+            <div class="card">
+              <h2>准备起飞！</h2>
+              <p>使用 <strong>← →</strong> 或 <strong>A / D</strong> 移动飞船，<strong>空格</strong> 暂停。</p>
+              <button id="startBtn">开始游戏</button>
+            </div>
+          </div>
+        </div>
+        <aside class="controls">
+          <h3>玩法提示</h3>
+          <ul>
+            <li>每 10 秒难度提升，陨石更快更密。</li>
+            <li>吃到能量球可短暂护盾。</li>
+            <li>按空格可暂停/继续。</li>
+          </ul>
+          <button id="restartBtn" class="ghost">重新开始</button>
+        </aside>
+      </main>
+
+      <footer class="footer">
+        <p>祝你玩得开心！🚀</p>
+      </footer>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
